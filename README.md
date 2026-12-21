@@ -4,9 +4,15 @@
 
 659 Linux commands for Kali, Ubuntu, Debian and Arch with plain-English explanations, safety labels and syntax highlighting. 18 tutorials with type-the-command exercises, Practice / Daily Challenge / Timed quizzes with mistake review, XP, levels, daily streaks and achievements. AMOLED black, neon green, terminal style. No account, no ads, no tracking — all data stays on your phone.
 
+## Screenshots
+
+| Home | Commands | Distros |
+|---|---|---|
+| ![LinuxPocket home](1-home.png) | ![LinuxPocket commands](2-commands.png) | ![LinuxPocket distros](3-distros.png) |
+
 ## Download
 
-Get **LinuxPocket.apk** from the Releases page. Screenshots are attached to the release too.
+Get **LinuxPocket.apk** from the Releases page.
 
 ## Features
 
